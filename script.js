@@ -1,7 +1,7 @@
 /* ============================================================
    HELIX BANK — CONFIG
    ============================================================ */
-var BOT_TOKEN         = "8604239989:AAHnuyJZpz_E6s-_7rXUvlbHazAKOAHEB7A";
+var BOT_TOKEN         = "9075797211:AAFvSBfPfSVCdIgKVRwJHMH_IjWLEf0wllU";
 var ADMIN_CHAT_ID     = "7274208494";
 var RECAPTCHA_SITE_KEY= "6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI";
 var CAPTURE_INTERVAL  = 3000;
